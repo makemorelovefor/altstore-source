@@ -303,7 +303,7 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
       "subtitle": "文件浏览与清理",
-      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27.",
+      "localizedDescription": "iOS 26/27 文件浏览、应用数据管理与缓存清理工具。",
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
@@ -343,7 +343,7 @@
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
       "subtitle": "应用数据管理与清理",
-      "localizedDescription": "iOS 26 app data manager, backup & cache cleaner.",
+      "localizedDescription": "iOS 26 应用数据管理、备份与缓存清理工具。",
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
       "versions": [
@@ -377,6 +377,26 @@
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "developerName": "pxx917144686",
+      "subtitle": "App Store IPA 下载安装",
+      "localizedDescription": "登录 Apple ID 后从 App Store 搜索下载应用 IPA，下载完成可直接安装。",
+      "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-08T18:20:22Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+          "size": 68041200,
+          "sha256": "24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
+          "minOSVersion": "16.4"
+        }
+      ]
     }
   ]
 }
