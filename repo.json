@@ -198,6 +198,85 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "App Store IPA 下载安装",
+      "localizedDescription": "iOS App Store IPA 下载与安装工具，可下载商店应用的安装包并安装。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "buildVersion": "41",
+          "date": "2026-11-23T15:22:43Z",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "size": 50052300,
+          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "免重签名运行未签名应用",
+      "localizedDescription": "在 iPhone 上免重签名运行未签名应用的容器。",
+      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "MeloX",
+      "bundleIdentifier": "moye.MeloX",
+      "developerName": "youshen2",
+      "subtitle": "第三方网易云客户端",
+      "localizedDescription": "专为 iOS 原生开发的第三方网易云客户端，SwiftUI + 液体玻璃设计。",
+      "iconURL": "https://raw.githubusercontent.com/youshen2/MeloX/main/MeloX/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "9110600",
+          "date": "2026-12-05T12:37:23Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
+          "size": 34402925,
+          "sha256": "ddcb94897e038de07a4754dfc2e53c318cf35685d3f6abaf36870a1525d8d211",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "MiniWatts",
+      "bundleIdentifier": "org.zhaohe.MiniWatts",
+      "developerName": "ResistanceTo",
+      "subtitle": "电池充电监测仪",
+      "localizedDescription": "iPhone 电池、充电与温度监测仪：真实充电功率、入池功率、30 个温度传感器与 USB-PD 握手。",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "buildVersion": "23",
+          "date": "2026-12-06T05:02:49Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+          "size": 3381818,
+          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32",
+          "minOSVersion": "17.0"
+        }
+      ]
     }
   ]
 }
