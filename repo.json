@@ -277,6 +277,106 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "WCLab",
+      "bundleIdentifier": "com.huami.wclab",
+      "developerName": "huami1314",
+      "subtitle": "微信灰度实验开关",
+      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "12072001",
+          "date": "2026-12-07T12:02:59Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+          "size": 993354,
+          "sha256": "9da81376d5481f2c120b4a04c864bb501f342702a29ef717d3f0ff367b418409",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "WQFiles",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "文件浏览与清理",
+      "localizedDescription": "File browser, app data manager and cache cleaner for iOS 26 and 27.",
+      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.9.50",
+          "buildVersion": "124",
+          "date": "2026-12-07T19:05:23Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+          "size": 3618141,
+          "sha256": "76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "WQGuard",
+      "bundleIdentifier": "com.wqguard.app",
+      "developerName": "Kianuni",
+      "subtitle": "沙盒越权检测与 IPA 审查",
+      "localizedDescription": "面向 iOS 26.2+/27.x 的只读沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具。",
+      "iconURL": "https://raw.githubusercontent.com/Kianuni/WQGuard/main/WQGuard/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.3.6",
+          "buildVersion": "27",
+          "date": "2026-11-20T07:45:40Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+          "size": 2788591,
+          "sha256": "1a85d5d4ac1cd9fafbd0c9d92bbd3c85793878465216efaefab00702b498806f",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "WQManager",
+      "bundleIdentifier": "mumu.pduola.WQManager",
+      "developerName": "hseons",
+      "subtitle": "应用数据管理与清理",
+      "localizedDescription": "iOS 26 app data manager, backup & cache cleaner.",
+      "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "9",
+          "date": "2026-12-08T09:50:08Z",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+          "size": 1343436,
+          "sha256": "909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "第三方知乎客户端",
+      "localizedDescription": "知乎--：一款轻量、简洁的第三方知乎客户端。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "0.10.1",
+          "buildVersion": "1",
+          "date": "2026-11-25T07:00:41Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "size": 14916202,
+          "sha256": "a5f8a78eeb5a4ebef918a96f39c6dfabd6236579a42fd3b5949a9673e9928669",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png"
     }
   ]
 }
