@@ -48,6 +48,7 @@
       "developerName": "RegramDev",
       "subtitle": "第三方 Telegram 客户端",
       "localizedDescription": "基于 Telegram-iOS 的第三方客户端 Reza。",
+      "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Reza/RGBranding/AppIcons.xcassets/RGClassic.appiconset/RGClassic-light.png",
       "category": "social",
       "versions": [
         {
@@ -106,6 +107,7 @@
       "developerName": "Anyu1014",
       "subtitle": "一处听五家",
       "localizedDescription": "Antunes · 一处听五家：网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐。",
+      "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "music",
       "versions": [
         {
@@ -265,6 +267,7 @@
       "developerName": "ResistanceTo",
       "subtitle": "电池充电监测仪",
       "localizedDescription": "iPhone 电池、充电与温度监测仪：真实充电功率、入池功率、30 个温度传感器与 USB-PD 握手。",
+      "iconURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/icon.png",
       "category": "utilities",
       "versions": [
         {
