@@ -1,0 +1,203 @@
+{
+  "name": "makemorelovefor",
+  "identifier": "com.makemorelovefor.source",
+  "sourceURL": "https://raw.githubusercontent.com/makemorelovefor/altstore-source/main/repo.json",
+  "categories": [
+    "entertainment",
+    "social",
+    "music",
+    "books",
+    "utilities"
+  ],
+  "news": [],
+  "apps": [
+    {
+      "name": "Yingxia 映匣",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "Free, native TVBox player",
+      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon",
+      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.45",
+          "buildVersion": "84",
+          "date": "2026-12-09",
+          "localizedDescription": "• 无损音轨保持无损\n• 更整洁的“现在观看”\n• 小说阅读器\n• 音乐\n• 播放器\n• 其他修复\n\n• Lossless Sound Stays Lossless\n• A Tidier Watch Now\n• Novel Reader\n• Music\n• Player\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.45/Yingxia-1.8.45-ios.ipa",
+          "size": 214091951,
+          "sha256": "fb18200e39c6ed0cb1d50199a30be9d84b240b1217244cbe383fdf5b9adc8418",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+        }
+      }
+    },
+    {
+      "name": "Reza",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "subtitle": "第三方 Telegram 客户端",
+      "localizedDescription": "基于 Telegram-iOS 的第三方客户端 Reza。",
+      "category": "social",
+      "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "34670",
+          "date": "2026-12-05T02:35:25Z",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34670/Reza-13.5-b34670.ipa",
+          "size": 133424354,
+          "sha256": "fe7db29b3be9211c61e284f8e0ce6993d28d7bb63ae0122aba23c35a2a42609c",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "ReelFlow",
+      "bundleIdentifier": "com.reelflow.app",
+      "developerName": "Ryderwe",
+      "subtitle": "ReelFlow iOS 客户端",
+      "localizedDescription": "ReelFlow 短视频客户端。",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "5.2.0",
+          "buildVersion": "261113",
+          "date": "2026-11-14T08:14:35Z",
+          "downloadURL": "https://github.com/Ryderwe/ReelFlow-Releases/releases/download/261113/ReelFlow-iOS-5.2.0-261113-Unsigned.ipa",
+          "size": 81849362,
+          "sha256": "426acd33913f886a0250b655ef502266dc9fa1c35e21d9c071eda3697f485498",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "映匣二开版",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "lmentor",
+      "subtitle": "映匣二开版：自定义播放器界面",
+      "localizedDescription": "lmentor 的映匣二开版，基于 jo32/tvbox-silicon，自定义播放器界面（标题 + 4K/HEVC 角标、顶部速度/时间/电量栏）。",
+      "iconURL": "https://raw.githubusercontent.com/lmentor/tvbox-silicon/main/Config/iOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.8.13",
+          "buildVersion": "13",
+          "date": "2026-12-09T02:02:07Z",
+          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
+          "size": 113614132,
+          "sha256": "a2bbdcd077f52afe77ea85f45a5350a01c7fe03b9c352306afa515f43db5da4e",
+          "minOSVersion": "16.2"
+        }
+      ]
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "subtitle": "一处听五家",
+      "localizedDescription": "Antunes · 一处听五家：网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐。",
+      "category": "music",
+      "versions": [
+        {
+          "version": "3.1",
+          "buildVersion": "25",
+          "date": "2026-12-07T18:12:01Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/3.1/Antunes-3.1.ipa",
+          "size": 6738905,
+          "sha256": "5ab1edaf88d4667d0607190ecfcf14fbcbfb049b845e725f1c6d9c61add07826",
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
+      "name": "LightNovelShelf",
+      "bundleIdentifier": "app.lightnovel.shelf",
+      "developerName": "LightNovelShelf",
+      "subtitle": "轻书架官方客户端",
+      "localizedDescription": "轻书架官方 Flutter 客户端，面向 iOS、iPadOS 与 Android，支持书架管理、在线阅读、翻页动画、双页阅读与自动更新。",
+      "iconURL": "https://raw.githubusercontent.com/LightNovelShelf/Flutter/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "category": "books",
+      "versions": [
+        {
+          "version": "1.13.3",
+          "buildVersion": "27",
+          "date": "2026-11-25T03:28:26Z",
+          "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
+          "size": 11911212,
+          "sha256": "f09d55bd4701178fcf8a01077c58c4cb99043e94592bd3e1fb4a5c26f8330e94",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "GestaltX",
+      "bundleIdentifier": "com.huami.gestultx",
+      "developerName": "huamidev",
+      "subtitle": "MobileGestalt 编辑器",
+      "localizedDescription": "A MobileGestalt editor for iOS 27.x with region-code and sales-region tweaks.",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11140102",
+          "date": "2026-11-13T16:46:05Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "BiliFast",
+      "bundleIdentifier": "com.kaichuan.bilifast",
+      "developerName": "KaiC",
+      "subtitle": "第三方 B 站客户端",
+      "localizedDescription": "从零写的第三方 B 站客户端，界面和官方 App 一样，内置 BTR 下载引擎。",
+      "iconURL": "https://raw.githubusercontent.com/KaiC5504/BiliFast/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.6.1",
+          "buildVersion": "1",
+          "date": "2026-12-07T09:18:13Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+          "size": 19772825,
+          "sha256": "8df99d35b25278e0eff5fca5c792d26a1a096684673984b07cef73ae8f2e45fc",
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "Cloudn",
+      "bundleIdentifier": "com.mengangs.Cloudn",
+      "developerName": "mengangs",
+      "subtitle": "网盘高速下载",
+      "localizedDescription": "粘贴分享链接，浏览并高速下载网盘文件与短视频，所有解析在手机本地完成，无服务器不收集数据。",
+      "iconURL": "https://raw.githubusercontent.com/mengangs/Cloudn/main/Cloudn/Assets.xcassets/AppIcon.appiconset/AppIcon-Light.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.4.2",
+          "buildVersion": "15",
+          "date": "2026-11-14T07:41:19Z",
+          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+          "size": 9034290,
+          "sha256": "469881a2ebc827a2eaead2bdde9adaee469d4c34aec6e7b0028ca0925c008885",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
