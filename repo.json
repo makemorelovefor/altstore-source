@@ -1,406 +1,553 @@
 {
-  "name": "makemorelovefor",
-  "identifier": "com.makemorelovefor.source",
-  "sourceURL": "https://raw.githubusercontent.com/makemorelovefor/altstore-source/main/repo.json",
-  "categories": [
-    "entertainment",
-    "social",
-    "music",
-    "books",
-    "utilities"
-  ],
-  "news": [],
-  "apps": [
+ "name": "makemorelovefor",
+ "identifier": "com.makemorelovefor.source",
+ "sourceURL": "https://raw.githubusercontent.com/makemorelovefor/altstore-source/main/repo.json",
+ "categories": [
+  "entertainment",
+  "social",
+  "music",
+  "books",
+  "utilities"
+ ],
+ "news": [],
+ "apps": [
+  {
+   "name": "Yingxia 映匣",
+   "bundleIdentifier": "com.jo32.yingxia.ios",
+   "developerName": "jo32",
+   "subtitle": "Free, native TVBox player",
+   "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon",
+   "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
+   "category": "entertainment",
+   "versions": [
     {
-      "name": "Yingxia 映匣",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "jo32",
-      "subtitle": "Free, native TVBox player",
-      "localizedDescription": "免费的原生 TVBox 播放器：直播频道、点播片库，以及一次搜索所有片源。\n\nFree, native TVBox player for iPhone and iPad. Live channels, on-demand catalogs and one search across all your sources.\n\nhttps://github.com/jo32/tvbox-silicon",
-      "iconURL": "https://yingxia.getmegaportal.com/assets/icon-512.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.45",
-          "buildVersion": "84",
-          "date": "2026-12-09",
-          "localizedDescription": "• 无损音轨保持无损\n• 更整洁的“现在观看”\n• 小说阅读器\n• 音乐\n• 播放器\n• 其他修复\n\n• Lossless Sound Stays Lossless\n• A Tidier Watch Now\n• Novel Reader\n• Music\n• Player\n• Other Fixes",
-          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.45/Yingxia-1.8.45-ios.ipa",
-          "size": 214091951,
-          "sha256": "fb18200e39c6ed0cb1d50199a30be9d84b240b1217244cbe383fdf5b9adc8418",
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
-          "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
-          "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
-          "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
-          "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
-        }
-      }
-    },
-    {
-      "name": "Reza",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "developerName": "RegramDev",
-      "subtitle": "第三方 Telegram 客户端",
-      "localizedDescription": "基于 Telegram-iOS 的第三方客户端 Reza。",
-      "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Reza/RGBranding/AppIcons.xcassets/RGClassic.appiconset/RGClassic-light.png",
-      "category": "social",
-      "versions": [
-        {
-          "version": "13.5",
-          "buildVersion": "34670",
-          "date": "2026-12-05T02:35:25Z",
-          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34670/Reza-13.5-b34670.ipa",
-          "size": 133424354,
-          "sha256": "fe7db29b3be9211c61e284f8e0ce6993d28d7bb63ae0122aba23c35a2a42609c",
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "ReelFlow",
-      "bundleIdentifier": "com.reelflow.app",
-      "developerName": "Ryderwe",
-      "subtitle": "ReelFlow iOS 客户端",
-      "localizedDescription": "ReelFlow 短视频客户端。",
-      "iconURL": "https://drive.google.com/uc?id=1ORXLaQid_mJcgn1WxBfpi7QwI-WNgGwC&export=download",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "5.2.0",
-          "buildVersion": "261113",
-          "date": "2026-11-14T08:14:35Z",
-          "downloadURL": "https://github.com/Ryderwe/ReelFlow-Releases/releases/download/261113/ReelFlow-iOS-5.2.0-261113-Unsigned.ipa",
-          "size": 81849362,
-          "sha256": "426acd33913f886a0250b655ef502266dc9fa1c35e21d9c071eda3697f485498",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "映匣二开版",
-      "bundleIdentifier": "com.jo32.yingxia.ios",
-      "developerName": "lmentor",
-      "subtitle": "映匣二开版：自定义播放器界面",
-      "localizedDescription": "lmentor 的映匣二开版，基于 jo32/tvbox-silicon，自定义播放器界面（标题 + 4K/HEVC 角标、顶部速度/时间/电量栏）。",
-      "iconURL": "https://raw.githubusercontent.com/lmentor/tvbox-silicon/main/Config/iOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.8.13",
-          "buildVersion": "13",
-          "date": "2026-12-09T02:02:07Z",
-          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
-          "size": 113614132,
-          "sha256": "a2bbdcd077f52afe77ea85f45a5350a01c7fe03b9c352306afa515f43db5da4e",
-          "minOSVersion": "16.2"
-        }
-      ]
-    },
-    {
-      "name": "Antunes",
-      "bundleIdentifier": "com.antunes.app",
-      "developerName": "Anyu1014",
-      "subtitle": "一处听五家",
-      "localizedDescription": "Antunes · 一处听五家：网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐。",
-      "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "music",
-      "versions": [
-        {
-          "version": "3.1",
-          "buildVersion": "25",
-          "date": "2026-12-07T18:12:01Z",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/3.1/Antunes-3.1.ipa",
-          "size": 6738905,
-          "sha256": "5ab1edaf88d4667d0607190ecfcf14fbcbfb049b845e725f1c6d9c61add07826",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "LightNovelShelf",
-      "bundleIdentifier": "app.lightnovel.shelf",
-      "developerName": "LightNovelShelf",
-      "subtitle": "轻书架官方客户端",
-      "localizedDescription": "轻书架官方 Flutter 客户端，面向 iOS、iPadOS 与 Android，支持书架管理、在线阅读、翻页动画、双页阅读与自动更新。",
-      "iconURL": "https://raw.githubusercontent.com/LightNovelShelf/Flutter/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "category": "books",
-      "versions": [
-        {
-          "version": "1.13.3",
-          "buildVersion": "27",
-          "date": "2026-11-25T03:28:26Z",
-          "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
-          "size": 11911212,
-          "sha256": "f09d55bd4701178fcf8a01077c58c4cb99043e94592bd3e1fb4a5c26f8330e94",
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "GestaltX",
-      "bundleIdentifier": "com.huami.gestultx",
-      "developerName": "huamidev",
-      "subtitle": "MobileGestalt 编辑器",
-      "localizedDescription": "A MobileGestalt editor for iOS 27.x with region-code and sales-region tweaks.",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.1.1",
-          "buildVersion": "11140102",
-          "date": "2026-11-13T16:46:05Z",
-          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794,
-          "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "BiliFast",
-      "bundleIdentifier": "com.kaichuan.bilifast",
-      "developerName": "KaiC",
-      "subtitle": "第三方 B 站客户端",
-      "localizedDescription": "从零写的第三方 B 站客户端，界面和官方 App 一样，内置 BTR 下载引擎。",
-      "iconURL": "https://raw.githubusercontent.com/KaiC5504/BiliFast/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.6.1",
-          "buildVersion": "1",
-          "date": "2026-12-07T09:18:13Z",
-          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
-          "size": 19772825,
-          "sha256": "8df99d35b25278e0eff5fca5c792d26a1a096684673984b07cef73ae8f2e45fc",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "Cloudn",
-      "bundleIdentifier": "com.mengangs.Cloudn",
-      "developerName": "mengangs",
-      "subtitle": "网盘高速下载",
-      "localizedDescription": "粘贴分享链接，浏览并高速下载网盘文件与短视频，所有解析在手机本地完成，无服务器不收集数据。",
-      "iconURL": "https://raw.githubusercontent.com/mengangs/Cloudn/main/Cloudn/Assets.xcassets/AppIcon.appiconset/AppIcon-Light.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.4.2",
-          "buildVersion": "15",
-          "date": "2026-11-14T07:41:19Z",
-          "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
-          "size": 9034290,
-          "sha256": "469881a2ebc827a2eaead2bdde9adaee469d4c34aec6e7b0028ca0925c008885",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "iPadn",
-      "bundleIdentifier": "app.local.iPadn",
-      "developerName": "mengangs",
-      "subtitle": "App Store IPA 下载安装",
-      "localizedDescription": "iOS App Store IPA 下载与安装工具，可下载商店应用的安装包并安装。",
-      "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "2.3.5",
-          "buildVersion": "41",
-          "date": "2026-11-23T15:22:43Z",
-          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-          "size": 50052300,
-          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "LiveContainer",
-      "bundleIdentifier": "com.kdt.livecontainer",
-      "developerName": "LiveContainer",
-      "subtitle": "免重签名运行未签名应用",
-      "localizedDescription": "在 iPhone 上免重签名运行未签名应用的容器。",
-      "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.8.0",
-          "buildVersion": "3.8.0",
-          "date": "2026-07-17T07:44:20Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-          "size": 4707271,
-          "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
-          "minOSVersion": "15.0"
-        }
-      ]
-    },
-    {
-      "name": "MeloX",
-      "bundleIdentifier": "moye.MeloX",
-      "developerName": "youshen2",
-      "subtitle": "第三方网易云客户端",
-      "localizedDescription": "专为 iOS 原生开发的第三方网易云客户端，SwiftUI + 液体玻璃设计。",
-      "iconURL": "https://raw.githubusercontent.com/youshen2/MeloX/main/MeloX/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "category": "music",
-      "versions": [
-        {
-          "version": "2.0",
-          "buildVersion": "9110600",
-          "date": "2026-12-05T12:37:23Z",
-          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
-          "size": 34402925,
-          "sha256": "ddcb94897e038de07a4754dfc2e53c318cf35685d3f6abaf36870a1525d8d211",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "ResistanceTo",
-      "subtitle": "电池充电监测仪",
-      "localizedDescription": "iPhone 电池、充电与温度监测仪：真实充电功率、入池功率、30 个温度传感器与 USB-PD 握手。",
-      "iconURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/icon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.7.1",
-          "buildVersion": "23",
-          "date": "2026-12-06T05:02:49Z",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "size": 3381818,
-          "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32",
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "WCLab",
-      "bundleIdentifier": "com.huami.wclab",
-      "developerName": "huami1314",
-      "subtitle": "微信灰度实验开关",
-      "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
-      "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.0.4",
-          "buildVersion": "12072001",
-          "date": "2026-12-07T12:02:59Z",
-          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
-          "size": 993354,
-          "sha256": "9da81376d5481f2c120b4a04c864bb501f342702a29ef717d3f0ff367b418409",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "WQFiles",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "kolbicz",
-      "subtitle": "文件浏览与清理",
-      "localizedDescription": "iOS 26/27 文件浏览、应用数据管理与缓存清理工具。",
-      "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.9.50",
-          "buildVersion": "124",
-          "date": "2026-12-07T19:05:23Z",
-          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
-          "size": 3618141,
-          "sha256": "76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "WQGuard",
-      "bundleIdentifier": "com.wqguard.app",
-      "developerName": "Kianuni",
-      "subtitle": "沙盒越权检测与 IPA 审查",
-      "localizedDescription": "面向 iOS 26.2+/27.x 的只读沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具。",
-      "iconURL": "https://raw.githubusercontent.com/Kianuni/WQGuard/main/WQGuard/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "1.3.6",
-          "buildVersion": "27",
-          "date": "2026-11-20T07:45:40Z",
-          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
-          "size": 2788591,
-          "sha256": "1a85d5d4ac1cd9fafbd0c9d92bbd3c85793878465216efaefab00702b498806f",
-          "minOSVersion": "16.0"
-        }
-      ]
-    },
-    {
-      "name": "WQManager",
-      "bundleIdentifier": "mumu.pduola.WQManager",
-      "developerName": "hseons",
-      "subtitle": "应用数据管理与清理",
-      "localizedDescription": "iOS 26 应用数据管理、备份与缓存清理工具。",
-      "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "0.7.0",
-          "buildVersion": "9",
-          "date": "2026-12-08T09:50:08Z",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
-          "size": 1343436,
-          "sha256": "909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1",
-          "minOSVersion": "26.0"
-        }
-      ]
-    },
-    {
-      "name": "知乎--",
-      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
-      "developerName": "huamurui",
-      "subtitle": "第三方知乎客户端",
-      "localizedDescription": "知乎--：一款轻量、简洁的第三方知乎客户端。",
-      "category": "social",
-      "versions": [
-        {
-          "version": "0.10.1",
-          "buildVersion": "1",
-          "date": "2026-11-25T07:00:41Z",
-          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "size": 14916202,
-          "sha256": "a5f8a78eeb5a4ebef918a96f39c6dfabd6236579a42fd3b5949a9673e9928669",
-          "minOSVersion": "16.4"
-        }
-      ],
-      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png"
-    },
-    {
-      "name": "APP",
-      "bundleIdentifier": "com.pxx917144686.App",
-      "developerName": "pxx917144686",
-      "subtitle": "App Store IPA 下载安装",
-      "localizedDescription": "登录 Apple ID 后从 App Store 搜索下载应用 IPA，下载完成可直接安装。",
-      "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
-      "category": "utilities",
-      "versions": [
-        {
-          "version": "3.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-08T18:20:22Z",
-          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
-          "size": 68041200,
-          "sha256": "24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
-          "minOSVersion": "16.4"
-        }
-      ]
+     "version": "1.8.45",
+     "buildVersion": "84",
+     "date": "2026-12-09",
+     "localizedDescription": "• 无损音轨保持无损\n• 更整洁的“现在观看”\n• 小说阅读器\n• 音乐\n• 播放器\n• 其他修复\n\n• Lossless Sound Stays Lossless\n• A Tidier Watch Now\n• Novel Reader\n• Music\n• Player\n• Other Fixes",
+     "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.45/Yingxia-1.8.45-ios.ipa",
+     "size": 214091951,
+     "sha256": "fb18200e39c6ed0cb1d50199a30be9d84b240b1217244cbe383fdf5b9adc8418",
+     "minOSVersion": "17.0"
     }
-  ]
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSFaceIDUsageDescription": "Unlocks Yingxia and its locked profiles.",
+     "NSLocalNetworkUsageDescription": "Connect to the local media and subscription services you configure, find Yingxia on your other devices, and receive links you send from a phone.",
+     "NSMicrophoneUsageDescription": "Lets you speak to the assistant instead of typing.",
+     "NSPhotoLibraryAddUsageDescription": "Adds frames you save from videos, and sign-in codes, to Photos.",
+     "NSSpeechRecognitionUsageDescription": "Turns what you say to the assistant into text."
+    }
+   }
+  },
+  {
+   "name": "Reza",
+   "bundleIdentifier": "app.swiftgram.ios",
+   "developerName": "RegramDev",
+   "subtitle": "第三方 Telegram 客户端",
+   "localizedDescription": "基于 Telegram-iOS 的第三方客户端 Reza。",
+   "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Reza/RGBranding/AppIcons.xcassets/RGClassic.appiconset/RGClassic-light.png",
+   "category": "social",
+   "versions": [
+    {
+     "version": "13.5",
+     "buildVersion": "34670",
+     "date": "2026-12-05T02:35:25Z",
+     "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34670/Reza-13.5-b34670.ipa",
+     "size": 133424354,
+     "sha256": "fe7db29b3be9211c61e284f8e0ce6993d28d7bb63ae0122aba23c35a2a42609c",
+     "minOSVersion": "15.0"
+    }
+   ]
+  },
+  {
+   "name": "ReelFlow",
+   "bundleIdentifier": "com.reelflow.app",
+   "developerName": "Ryderwe",
+   "subtitle": "ReelFlow iOS 客户端",
+   "localizedDescription": "ReelFlow 短视频客户端。",
+   "iconURL": "https://drive.google.com/uc?id=1ORXLaQid_mJcgn1WxBfpi7QwI-WNgGwC&export=download",
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "5.2.0",
+     "buildVersion": "261113",
+     "date": "2026-11-14T08:14:35Z",
+     "downloadURL": "https://github.com/Ryderwe/ReelFlow-Releases/releases/download/261113/ReelFlow-iOS-5.2.0-261113-Unsigned.ipa",
+     "size": 81849362,
+     "sha256": "426acd33913f886a0250b655ef502266dc9fa1c35e21d9c071eda3697f485498",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "映匣二开版",
+   "bundleIdentifier": "com.jo32.yingxia.ios",
+   "developerName": "lmentor",
+   "subtitle": "映匣二开版：自定义播放器界面",
+   "localizedDescription": "lmentor 的映匣二开版，基于 jo32/tvbox-silicon，自定义播放器界面（标题 + 4K/HEVC 角标、顶部速度/时间/电量栏）。",
+   "iconURL": "https://raw.githubusercontent.com/lmentor/tvbox-silicon/main/Config/iOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.8.13",
+     "buildVersion": "13",
+     "date": "2026-12-09T02:02:07Z",
+     "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
+     "size": 113614132,
+     "sha256": "a2bbdcd077f52afe77ea85f45a5350a01c7fe03b9c352306afa515f43db5da4e",
+     "minOSVersion": "16.2"
+    }
+   ]
+  },
+  {
+   "name": "Antunes",
+   "bundleIdentifier": "com.antunes.app",
+   "developerName": "Anyu1014",
+   "subtitle": "一处听五家",
+   "localizedDescription": "Antunes · 一处听五家：网易云音乐 / QQ 音乐 / 酷狗音乐 / 汽水音乐 / 波点音乐。",
+   "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "music",
+   "versions": [
+    {
+     "version": "3.1",
+     "buildVersion": "25",
+     "date": "2026-12-07T18:12:01Z",
+     "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/3.1/Antunes-3.1.ipa",
+     "size": 6738905,
+     "sha256": "5ab1edaf88d4667d0607190ecfcf14fbcbfb049b845e725f1c6d9c61add07826",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "LightNovelShelf",
+   "bundleIdentifier": "app.lightnovel.shelf",
+   "developerName": "LightNovelShelf",
+   "subtitle": "轻书架官方客户端",
+   "localizedDescription": "轻书架官方 Flutter 客户端，面向 iOS、iPadOS 与 Android，支持书架管理、在线阅读、翻页动画、双页阅读与自动更新。",
+   "iconURL": "https://raw.githubusercontent.com/LightNovelShelf/Flutter/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+   "category": "books",
+   "versions": [
+    {
+     "version": "1.13.3",
+     "buildVersion": "27",
+     "date": "2026-11-25T03:28:26Z",
+     "downloadURL": "https://github.com/LightNovelShelf/Flutter/releases/download/v1.13.3/app-ios-unsigned.ipa",
+     "size": 11911212,
+     "sha256": "f09d55bd4701178fcf8a01077c58c4cb99043e94592bd3e1fb4a5c26f8330e94",
+     "minOSVersion": "15.0"
+    }
+   ]
+  },
+  {
+   "name": "GestaltX",
+   "bundleIdentifier": "com.huami.gestultx",
+   "developerName": "huamidev",
+   "subtitle": "MobileGestalt 编辑器",
+   "localizedDescription": "A MobileGestalt editor for iOS 27.x with region-code and sales-region tweaks.",
+   "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.1.1",
+     "buildVersion": "11140102",
+     "date": "2026-11-13T16:46:05Z",
+     "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+     "size": 6774794,
+     "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708",
+     "minOSVersion": "26.0"
+    }
+   ]
+  },
+  {
+   "name": "BiliFast",
+   "bundleIdentifier": "com.kaichuan.bilifast",
+   "developerName": "KaiC",
+   "subtitle": "第三方 B 站客户端",
+   "localizedDescription": "从零写的第三方 B 站客户端，界面和官方 App 一样，内置 BTR 下载引擎。",
+   "iconURL": "https://raw.githubusercontent.com/KaiC5504/BiliFast/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+   "category": "entertainment",
+   "versions": [
+    {
+     "version": "1.6.1",
+     "buildVersion": "1",
+     "date": "2026-12-07T09:18:13Z",
+     "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.1-1/BiliFast-1.6.1-1.ipa",
+     "size": 19772825,
+     "sha256": "8df99d35b25278e0eff5fca5c792d26a1a096684673984b07cef73ae8f2e45fc",
+     "minOSVersion": "26.0"
+    }
+   ]
+  },
+  {
+   "name": "Cloudn",
+   "bundleIdentifier": "com.mengangs.Cloudn",
+   "developerName": "mengangs",
+   "subtitle": "网盘高速下载",
+   "localizedDescription": "粘贴分享链接，浏览并高速下载网盘文件与短视频，所有解析在手机本地完成，无服务器不收集数据。",
+   "iconURL": "https://raw.githubusercontent.com/mengangs/Cloudn/main/Cloudn/Assets.xcassets/AppIcon.appiconset/AppIcon-Light.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.4.2",
+     "buildVersion": "15",
+     "date": "2026-11-14T07:41:19Z",
+     "downloadURL": "https://github.com/mengangs/Cloudn/releases/download/v1.4.2/Cloudn-v1.4.2.ipa",
+     "size": 9034290,
+     "sha256": "469881a2ebc827a2eaead2bdde9adaee469d4c34aec6e7b0028ca0925c008885",
+     "minOSVersion": "17.0"
+    }
+   ]
+  },
+  {
+   "name": "iPadn",
+   "bundleIdentifier": "app.local.iPadn",
+   "developerName": "mengangs",
+   "subtitle": "App Store IPA 下载安装",
+   "localizedDescription": "iOS App Store IPA 下载与安装工具，可下载商店应用的安装包并安装。",
+   "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "2.3.5",
+     "buildVersion": "41",
+     "date": "2026-11-23T15:22:43Z",
+     "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+     "size": 50052300,
+     "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "LiveContainer",
+   "bundleIdentifier": "com.kdt.livecontainer",
+   "developerName": "LiveContainer",
+   "subtitle": "免重签名运行未签名应用",
+   "localizedDescription": "在 iPhone 上免重签名运行未签名应用的容器。",
+   "iconURL": "https://raw.githubusercontent.com/LiveContainer/LiveContainer/main/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "3.8.0",
+     "buildVersion": "3.8.0",
+     "date": "2026-07-17T07:44:20Z",
+     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+     "size": 4707271,
+     "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
+     "minOSVersion": "15.0"
+    }
+   ]
+  },
+  {
+   "name": "MeloX",
+   "bundleIdentifier": "moye.MeloX",
+   "developerName": "youshen2",
+   "subtitle": "第三方网易云客户端",
+   "localizedDescription": "专为 iOS 原生开发的第三方网易云客户端，SwiftUI + 液体玻璃设计。",
+   "iconURL": "https://raw.githubusercontent.com/youshen2/MeloX/main/MeloX/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+   "category": "music",
+   "versions": [
+    {
+     "version": "2.0",
+     "buildVersion": "9110600",
+     "date": "2026-12-05T12:37:23Z",
+     "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
+     "size": 34402925,
+     "sha256": "ddcb94897e038de07a4754dfc2e53c318cf35685d3f6abaf36870a1525d8d211",
+     "minOSVersion": "26.0"
+    }
+   ]
+  },
+  {
+   "name": "MiniWatts",
+   "bundleIdentifier": "org.zhaohe.MiniWatts",
+   "developerName": "ResistanceTo",
+   "subtitle": "电池充电监测仪",
+   "localizedDescription": "iPhone 电池、充电与温度监测仪：真实充电功率、入池功率、30 个温度传感器与 USB-PD 握手。",
+   "iconURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/master/docs/icon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.7.1",
+     "buildVersion": "23",
+     "date": "2026-12-06T05:02:49Z",
+     "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
+     "size": 3381818,
+     "sha256": "2f39adc652260faa1de8da5c7496de9effeb99f60362610be3db1110de22dc32",
+     "minOSVersion": "17.0"
+    }
+   ]
+  },
+  {
+   "name": "WCLab",
+   "bundleIdentifier": "com.huami.wclab",
+   "developerName": "huami1314",
+   "subtitle": "微信灰度实验开关",
+   "localizedDescription": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱。",
+   "iconURL": "https://raw.githubusercontent.com/huami1314/WCLab/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.0.4",
+     "buildVersion": "12072001",
+     "date": "2026-12-07T12:02:59Z",
+     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v1.0.4/WCLab_1.0.4.ipa",
+     "size": 993354,
+     "sha256": "9da81376d5481f2c120b4a04c864bb501f342702a29ef717d3f0ff367b418409",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "WQFiles",
+   "bundleIdentifier": "cz.kolbi.wqfiles",
+   "developerName": "kolbicz",
+   "subtitle": "文件浏览与清理",
+   "localizedDescription": "iOS 26/27 文件浏览、应用数据管理与缓存清理工具。",
+   "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.9.50",
+     "buildVersion": "124",
+     "date": "2026-12-07T19:05:23Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa",
+     "size": 3618141,
+     "sha256": "76ac1bd659c9f110207a5be352b7e670d579fd4b721c80a40dc9d182782e7b69",
+     "minOSVersion": "26.0"
+    }
+   ]
+  },
+  {
+   "name": "WQGuard",
+   "bundleIdentifier": "com.wqguard.app",
+   "developerName": "Kianuni",
+   "subtitle": "沙盒越权检测与 IPA 审查",
+   "localizedDescription": "面向 iOS 26.2+/27.x 的只读沙盒越权检测、侧载 IPA 审查与固件 CVE 防护工具。",
+   "iconURL": "https://raw.githubusercontent.com/Kianuni/WQGuard/main/WQGuard/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.3.6",
+     "buildVersion": "27",
+     "date": "2026-11-20T07:45:40Z",
+     "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.6/WQGuard_v1.3.6.ipa",
+     "size": 2788591,
+     "sha256": "1a85d5d4ac1cd9fafbd0c9d92bbd3c85793878465216efaefab00702b498806f",
+     "minOSVersion": "16.0"
+    }
+   ]
+  },
+  {
+   "name": "WQManager",
+   "bundleIdentifier": "mumu.pduola.WQManager",
+   "developerName": "hseons",
+   "subtitle": "应用数据管理与清理",
+   "localizedDescription": "iOS 26 应用数据管理、备份与缓存清理工具。",
+   "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/WQManager/WQManager/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.7.0",
+     "buildVersion": "9",
+     "date": "2026-12-08T09:50:08Z",
+     "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.0/WQManager-0.7.0.ipa",
+     "size": 1343436,
+     "sha256": "909287999577f72d6e778e62c7435db394396141bfb446a17b7d22a17a5401a1",
+     "minOSVersion": "26.0"
+    }
+   ]
+  },
+  {
+   "name": "知乎--",
+   "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+   "developerName": "huamurui",
+   "subtitle": "第三方知乎客户端",
+   "localizedDescription": "知乎--：一款轻量、简洁的第三方知乎客户端。",
+   "category": "social",
+   "versions": [
+    {
+     "version": "0.10.1",
+     "buildVersion": "1",
+     "date": "2026-11-25T07:00:41Z",
+     "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+     "size": 14916202,
+     "sha256": "a5f8a78eeb5a4ebef918a96f39c6dfabd6236579a42fd3b5949a9673e9928669",
+     "minOSVersion": "16.4"
+    }
+   ],
+   "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/a396c80b36f49ea6de138f273e23cfde2c03835e/src/assets/images/icon.png"
+  },
+  {
+   "name": "APP",
+   "bundleIdentifier": "com.pxx917144686.App",
+   "developerName": "pxx917144686",
+   "subtitle": "App Store IPA 下载安装",
+   "localizedDescription": "登录 Apple ID 后从 App Store 搜索下载应用 IPA，下载完成可直接安装。",
+   "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "3.1.0",
+     "buildVersion": "1",
+     "date": "2026-12-08T18:20:22Z",
+     "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.0/APP_3.1.0.ipa",
+     "size": 68041200,
+     "sha256": "24d3709978ff364e14eb06d27f5e5738b68e23122087868c3c5c4408cc40237a",
+     "minOSVersion": "16.4"
+    }
+   ]
+  },
+  {
+   "name": "1024app",
+   "bundleIdentifier": "com.cl.NewT66y.2023",
+   "developerName": "1024app",
+   "subtitle": "1024 社区第三方客户端",
+   "localizedDescription": "1024 社区第三方客户端（小草），浏览帖子、保存图片到相册。",
+   "iconURL": "https://drive.google.com/uc?id=1S6or5XhUtJH6LhFWGgh7zk7DoQX9bG0k&export=download",
+   "category": "social",
+   "versions": [
+    {
+     "version": "2.3.6",
+     "buildVersion": "1",
+     "date": "2023-05-30",
+     "localizedDescription": "1024 社区第三方客户端（小草）。",
+     "downloadURL": "https://drive.google.com/uc?id=14Yl03Qt5-hcF92-6YcPjEdmhjgm047uw&export=download",
+     "size": 1563395,
+     "sha256": "8a2a6110cb66729b6b342cc63bba048c64b241169d498f7a95294848272bda21",
+     "minOSVersion": "8.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [
+     "application-identifier",
+     "com.apple.developer.team-identifier",
+     "get-task-allow",
+     "keychain-access-groups"
+    ],
+    "privacy": {
+     "NSPhotoLibraryAddUsageDescription": "Save photo to your album",
+     "NSPhotoLibraryUsageDescription": "保存图片到相册"
+    }
+   }
+  },
+  {
+   "name": "Coda",
+   "bundleIdentifier": "wow.caicai.coda",
+   "developerName": "caicai",
+   "subtitle": "第三方音乐客户端",
+   "localizedDescription": "第三方音乐客户端，支持酷狗歌单与歌词显示。",
+   "iconURL": "https://drive.google.com/uc?id=1mzp6E6nHRoZd3bArif4j0fpnbpxv8X0I&export=download",
+   "category": "music",
+   "versions": [
+    {
+     "version": "0.1.6-beta3",
+     "buildVersion": "18",
+     "date": "2026-12-08",
+     "localizedDescription": "0.1.6 beta3 测试版。",
+     "downloadURL": "https://drive.google.com/uc?id=184XgP245OXPEG92i2mgO-TB5pYcKkQQz&export=download",
+     "size": 11980651,
+     "sha256": "cc1cfc1a33d43a21c3c1b907cce65c2a6cbe48599f5cce8e3b39bc4a05421b19",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSPhotoLibraryAddUsageDescription": "用于将听歌报告图片存储到照片。"
+    }
+   }
+  },
+  {
+   "name": "Moumusic",
+   "bundleIdentifier": "com.jiajia2222.moumusic.ios",
+   "developerName": "jiajia2222",
+   "subtitle": "第三方音乐播放器",
+   "localizedDescription": "第三方音乐播放器。",
+   "iconURL": "https://drive.google.com/uc?id=1YhnGfIPNQSIMJXZDwR_vaKrjaHacsXCo&export=download",
+   "category": "music",
+   "versions": [
+    {
+     "version": "1.4.53",
+     "buildVersion": "438",
+     "date": "2026-11-27",
+     "localizedDescription": "1.4.53 版本。",
+     "downloadURL": "https://drive.google.com/uc?id=14DVjfyKHZZcDcO6ACiu5Tz2E_VMFGLHl&export=download",
+     "size": 22693570,
+     "sha256": "a6a3b3d3093a2d5e6985428421b3aa06646df66cddb8371f0b600c386d9125ae",
+     "minOSVersion": "26.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSPhotoLibraryAddUsageDescription": "把 B 站视频的截图保存到相册"
+    }
+   }
+  },
+  {
+   "name": "LCSign",
+   "bundleIdentifier": "com.huami.LoadController",
+   "developerName": "huami1314",
+   "subtitle": "iOS 应用签名安装工具",
+   "localizedDescription": "在 iPhone 上直接为应用签名安装的工具（LoadController），可更换应用图标。",
+   "iconURL": "https://drive.google.com/uc?id=1EN0Iz5jsJ5uToVr7_JLQsXUf00H4l1U2&export=download",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.4",
+     "buildVersion": "8",
+     "date": "2026-11-15",
+     "localizedDescription": "1.4 版本。",
+     "downloadURL": "https://drive.google.com/uc?id=1SB1zoAZhA-RYTzREXUkZbqYFuLkY7edR&export=download",
+     "size": 22950826,
+     "sha256": "69cb20f12bab75c7994e53fe5fb0f511ed569697c34acdc94b7d673d13f20402",
+     "minOSVersion": "15.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSPhotoLibraryUsageDescription": "Choose a photo to crop and use as the app icon."
+    }
+   }
+  },
+  {
+   "name": "Sollin",
+   "bundleIdentifier": "com.leguandev.sollin.v2",
+   "developerName": "leguandev",
+   "subtitle": "iOS 侧载签名安装工具",
+   "localizedDescription": "iOS 应用侧载安装工具，支持音乐播放、DLNA 投屏与听歌识曲。",
+   "iconURL": "https://drive.google.com/uc?id=1f1QCcn25Nq2BKhL8tkZtqkZhmZ9IDEA8&export=download",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "2.0.0",
+     "buildVersion": "70",
+     "date": "2026-11-30",
+     "localizedDescription": "2.0.0 未签名版，可用 AltStore 等工具自行签名安装。",
+     "downloadURL": "https://drive.google.com/uc?id=18A9_zEUrKcmDdoXZZNeoB8cXkxqQmi4W&export=download",
+     "size": 26140639,
+     "sha256": "f7eb4a535199cbd9d010d3f83dc21725d5af77d4b8d82758613a42d2fba80ee7",
+     "minOSVersion": "13.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSCameraUsageDescription": "Sollin 使用相机扫描你正在操作的电视上的登录二维码；扫描后仍需你主动确认授权。",
+     "NSLocalNetworkUsageDescription": "Sollin uses your local network to discover and control DLNA televisions and speakers you choose for music playback.",
+     "NSLocationWhenInUseUsageDescription": "Sollin may access your location only while you are using a third-party media picker that requires it. Sollin does not use location for tracking.",
+     "NSMicrophoneUsageDescription": "使用麦克风采集音乐片段，以识别正在播放的歌曲。",
+     "NSPhotoLibraryAddUsageDescription": "Allow Sollin to save shared lyric images to your photo library.",
+     "NSPhotoLibraryUsageDescription": "Allow Sollin to save shared lyric images to your photo library.",
+     "NSSiriUsageDescription": "允许 Siri 根据你说出的歌曲、歌手或歌单名称，在 Sollin 中搜索并播放音乐。"
+    }
+   }
+  }
+ ]
 }
