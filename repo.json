@@ -602,6 +602,33 @@
      "NSSiriUsageDescription": "允许 Siri 根据你说出的歌曲、歌手或歌单名称，在 Sollin 中搜索并播放音乐。"
     }
    }
+  },
+  {
+   "name": "iReloc",
+   "bundleIdentifier": "com.ireloc.ios",
+   "developerName": "copymuse",
+   "subtitle": "虚拟外设 GPS 定位模拟",
+   "localizedDescription": "面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具：通过系统 CoreAccessories 创建虚拟外设连接与 iAP2 端点，完成 MFi-v3 鉴权及 NMEA 报文下发，使系统以标准外设 GPS 身份接收实时坐标。无需实体外设、无需电脑、无需配对文件、无需代理回环或 VPN，蜂窝网络下也可单机完成定位注入。基于 Reukix/Reloc 二次开发，免费开源（AGPL-3.0），仅限开发调试与技术研究。\n\nhttps://github.com/copymuse/iReloc",
+   "iconURL": "https://raw.githubusercontent.com/copymuse/iReloc/main/docs/icon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.1.0",
+     "buildVersion": "10",
+     "date": "2026-12-10",
+     "downloadURL": "https://github.com/copymuse/iReloc/releases/download/1.1.0/iReloc-v1.1.0.ipa",
+     "size": 6845016,
+     "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSLocationAlwaysAndWhenInUseUsageDescription": "Used during location injection to keep iReloc active in the background and prevent system suspension from dropping the simulated location.",
+     "NSLocationWhenInUseUsageDescription": "Used during location injection to keep iReloc running in the background and trigger system Location Services subscription."
+    }
+   }
   }
  ]
 }
