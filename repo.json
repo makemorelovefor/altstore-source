@@ -21,6 +21,15 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.8.47",
+     "buildVersion": "86",
+     "date": "2026-12-10",
+     "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.47/Yingxia-1.8.47-ios.ipa",
+     "size": 216445024,
+     "sha256": "f0744e1fd58c067458530c626f6342a9a5455574f0f2f5ec0f00a63a48aae06a",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.8.45",
      "buildVersion": "84",
      "date": "2026-12-09",
@@ -51,6 +60,15 @@
    "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Reza/RGBranding/AppIcons.xcassets/RGClassic.appiconset/RGClassic-light.png",
    "category": "social",
    "versions": [
+    {
+     "version": "13.5",
+     "buildVersion": "34671",
+     "date": "2026-12-10T16:56:41Z",
+     "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34671/Reza-13.5-b34671.ipa",
+     "size": 133464338,
+     "sha256": "c5b25ef24760a15b7e07ab4ce44cc94d5d0e40951f1eee42d134f3205fac365d",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "13.5",
      "buildVersion": "34670",
@@ -111,6 +129,15 @@
    "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
    "category": "music",
    "versions": [
+    {
+     "version": "3.5",
+     "buildVersion": "44",
+     "date": "2026-12-10T16:10:36Z",
+     "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/3.5/Antunes-3.5.ipa",
+     "size": 10081907,
+     "sha256": "fc33c274715caebb6a3b5e7046c0613ca1b2de881923330d8df23b237ebfb2ab",
+     "minOSVersion": "16.0"
+    },
     {
      "version": "3.1",
      "buildVersion": "25",
@@ -312,6 +339,15 @@
    "category": "utilities",
    "versions": [
     {
+     "version": "0.9.51",
+     "buildVersion": "125",
+     "date": "2026-12-10T17:56:22Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.51/WQFiles.ipa",
+     "size": 3678660,
+     "sha256": "59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "0.9.50",
      "buildVersion": "124",
      "date": "2026-12-07T19:05:23Z",
@@ -352,6 +388,15 @@
    "category": "utilities",
    "versions": [
     {
+     "version": "0.7.1",
+     "buildVersion": "10",
+     "date": "2026-12-10T10:02:06Z",
+     "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.7.1/WQManager-0.7.1.ipa",
+     "size": 1725248,
+     "sha256": "30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63",
+     "minOSVersion": "26.0"
+    },
+    {
      "version": "0.7.0",
      "buildVersion": "9",
      "date": "2026-12-08T09:50:08Z",
@@ -391,6 +436,15 @@
    "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
    "category": "utilities",
    "versions": [
+    {
+     "version": "3.1.1",
+     "buildVersion": "1",
+     "date": "2026-12-09T19:58:44Z",
+     "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.1/APP_3.1.1.ipa",
+     "size": 68125948,
+     "sha256": "c5dbe460852767aa62a228da3f39a04d50cabef6289044a1136fc2ffda7dc859",
+     "minOSVersion": "16.4"
+    },
     {
      "version": "3.1.0",
      "buildVersion": "1",
