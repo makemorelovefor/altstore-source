@@ -629,6 +629,56 @@
      "NSLocationWhenInUseUsageDescription": "Used during location injection to keep iReloc running in the background and trigger system Location Services subscription."
     }
    }
+  },
+  {
+   "name": "Facet",
+   "bundleIdentifier": "com.huami.facet",
+   "developerName": "huami1314",
+   "subtitle": "Wallet 卡面与系统状态栏定制工具",
+   "localizedDescription": "iOS Wallet 卡面、状态栏与系统界面定制工具（iOS 16.0–27.3）。签名安装需使用证书绑定的 Bundle ID。",
+   "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.1.6",
+     "buildVersion": "1",
+     "date": "2026-12-12",
+     "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.6/Facet_0.1.5.ipa",
+     "size": 752452,
+     "sha256": "79be29a214ab2a2be0d27b23c9fb0838c4dee148278d12c1235f8b688f778500",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+     "NSPhotoLibraryUsageDescription": "Choose an image to use as your Wallet card artwork."
+    }
+   }
+  },
+  {
+   "name": "Coda",
+   "bundleIdentifier": "com.iwrpu.bssh",
+   "developerName": "zhay1",
+   "subtitle": "Coda 自定义 UI 版",
+   "localizedDescription": "zhay1 的 Coda 自定义版（v0.1.5-my-ui），与 caicai 的 Coda 音乐客户端为不同应用。",
+   "iconURL": "https://drive.google.com/uc?id=1mzp6E6nHRoZd3bArif4j0fpnbpxv8X0I&export=download",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "0.1.5",
+     "buildVersion": "1",
+     "date": "2026-12-12",
+     "downloadURL": "https://github.com/zhay1/Coda-Release/releases/download/v0.1.5-my-ui/Coda-iOS-0.1.5.ipa",
+     "size": 10761723,
+     "sha256": "bba1243d1dd26829d2e3b2e927809f912807246980e4d1dfa7689d1db0cd1bed",
+     "minOSVersion": "16.0"
+    }
+   ],
+   "appPermissions": {
+    "entitlements": [],
+    "privacy": {}
+   }
   }
  ]
 }
