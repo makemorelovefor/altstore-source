@@ -547,11 +547,21 @@
    "name": "LCSign",
    "bundleIdentifier": "com.huami.LoadController",
    "developerName": "huami1314",
-   "subtitle": "iOS 应用签名安装工具",
-   "localizedDescription": "在 iPhone 上直接为应用签名安装的工具（LoadController），可更换应用图标。",
+   "subtitle": "iOS 签名与插件注入工具",
+   "localizedDescription": "简洁顺手的 iOS 签名工具：IPA 签名、证书管理、插件注入（LoadControl）、文件管理与应用安装。官网 sign.lc。",
    "iconURL": "https://drive.google.com/uc?id=1EN0Iz5jsJ5uToVr7_JLQsXUf00H4l1U2&export=download",
    "category": "utilities",
    "versions": [
+    {
+     "version": "1.5",
+     "buildVersion": "2",
+     "date": "2026-12-12",
+     "localizedDescription": "1.5 版本，官网 sign.lc 官方下载。",
+     "downloadURL": "https://res.lcsignx.com/d/LCSign.ipa?sign=AvPw1uVguTFnZgI4EUEN1CEk-JtjID6YPaY1sTxMNPU=:0",
+     "size": 20912542,
+     "sha256": "a42bdd5d39cb27b4e84c4ddf26084def58ef6363306449298681c6908773cb75",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "1.4",
      "buildVersion": "8",
