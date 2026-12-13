@@ -21,6 +21,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.51",
+          "buildVersion": "90",
+          "date": "2026-12-14",
+          "localizedDescription": "• mpv 播放内核\n• 音乐源移到点播源页面\n• 为插件源设置 Cookie\n• 搜索与 RSS\n• 小说与漫画\n• 静音网站的人机验证\n• 设置与备份\n• 其他修复\n\n• mpv Player Engine\n• Music Sources on the Sources Page\n• Cookies for Sources\n• Search and RSS\n• Novels and Comics\n• Mute a Site's Human Checks\n• Settings and Backups\n• Other Fixes",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.51/Yingxia-1.8.51-ios.ipa",
+          "size": 236105004,
+          "sha256": "dc99d799bfff40baef2a71e1c6ed016c17e413188d3f0d373403d45d5f423834",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.47",
           "buildVersion": "86",
           "date": "2026-12-10",
@@ -129,6 +139,15 @@
       "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "music",
       "versions": [
+        {
+          "version": "3.8",
+          "buildVersion": "49",
+          "date": "2026-12-13T15:42:17Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/3.8/Antunes-3.8.ipa",
+          "size": 11115722,
+          "sha256": "7846575e426db2b5139094e47e0c88e49e78cf6224b5a943ab2a85f8f13c702c",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.5",
           "buildVersion": "44",
@@ -280,6 +299,15 @@
       "versions": [
         {
           "version": "2.0",
+          "buildVersion": "9110601",
+          "date": "2026-12-12T07:52:42Z",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.1/MeloX-iOS-unsigned.ipa",
+          "size": 34588870,
+          "sha256": "a74cd12efb028b306fe5728a2953e13d7171e822916c6af6ef7472a220a086d3",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0",
           "buildVersion": "9110600",
           "date": "2026-12-05T12:37:23Z",
           "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
@@ -319,6 +347,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.0.3",
+          "buildVersion": "12121654",
+          "date": "2026-12-12T08:55:43Z",
+          "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.3/WCLab_2.0.3.ipa",
+          "size": 1138249,
+          "sha256": "46a726a023b31ea41ab761ba13cc3b08fc6b6e9166f50505464fd16e60dbc2d5",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.4",
           "buildVersion": "12072001",
           "date": "2026-12-07T12:02:59Z",
@@ -338,6 +375,15 @@
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.71",
+          "buildVersion": "137",
+          "date": "2026-12-13T16:35:50Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.71/WQFiles.ipa",
+          "size": 3893984,
+          "sha256": "97642ca2aa75c744eddcb7e7172a172ae2e21909ef504083fe68c9662cae4664",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.51",
           "buildVersion": "125",
@@ -436,6 +482,15 @@
       "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.1.5",
+          "buildVersion": "1",
+          "date": "2026-12-13T16:32:23Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.5/APP_3.1.5.ipa",
+          "size": 74804412,
+          "sha256": "3ddde9fd7b98f5cc420f3bc84884355e870dde84fae3045569ae261e0c78e3f8",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "3.1.1",
           "buildVersion": "1",
@@ -554,6 +609,16 @@
       "versions": [
         {
           "version": "1.5",
+          "buildVersion": "4",
+          "date": "2026-12-14",
+          "localizedDescription": "1.5 版本（build 4），官网 sign.lc 官方下载。",
+          "downloadURL": "https://res.lcsignx.com/d/LCSign.ipa?sign=AvPw1uVguTFnZgI4EUEN1CEk-JtjID6YPaY1sTxMNPU=:0",
+          "size": 21649572,
+          "sha256": "55c637127fe970ca96e9f24dfc673298151b12e3cee5581ea589bfc4c3a4e6e1",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.5",
           "buildVersion": "2",
           "date": "2026-12-12",
           "localizedDescription": "1.5 版本，官网 sign.lc 官方下载。",
@@ -650,6 +715,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.1.10",
+          "buildVersion": "1",
+          "date": "2026-12-13T14:09:45Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.1.10/Facet_0.1.10.ipa",
+          "size": 980404,
+          "sha256": "fb2b51b9b83d43a8c3bbebfa2885545b6313489d690c5b58f1c4110c877b091a",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.6",
           "buildVersion": "1",
           "date": "2026-12-12",
@@ -726,6 +800,15 @@
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.9.2",
+          "buildVersion": "1",
+          "date": "2026-12-13T19:56:03Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
+          "size": 159356049,
+          "sha256": "e253d886d434ee44ccd288c8f97310798317bb7328ee53b8ba794dc61b56eea9",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.8.2",
           "buildVersion": "1",
