@@ -716,6 +716,26 @@
      "NSLocationWhenInUseUsageDescription": "Gnoix 需要使用定位权限进行虚拟定位，并为容器应用提供系统定位能力。"
     }
    }
+  },
+  {
+   "name": "DSH Go",
+   "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+   "developerName": "ccch1mneyyy",
+   "subtitle": "DeepSeek Harness 手机客户端",
+   "localizedDescription": "DeepSeek Harness 的社区手机客户端（非官方、开源）：引擎可本机运行，也可 SSH 远程连接电脑/服务器；可接 DeepSeek 账号/API Key 及 OpenAI、Anthropic 兼容服务。",
+   "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+   "category": "utilities",
+   "versions": [
+    {
+     "version": "1.8.2",
+     "buildVersion": "1",
+     "date": "2026-12-10T00:00:00Z",
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
+     "size": 139341970,
+     "sha256": "a82d10520cd83e15ca4a39ccd03a60356f8d505b8aa18857cc2875438c166b29",
+     "minOSVersion": "15.0"
+    }
+   ]
   }
  ]
 }
