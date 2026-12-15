@@ -21,6 +21,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.52",
+          "buildVersion": "91",
+          "date": "2026-12-15",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.52/Yingxia-1.8.52-ios.ipa",
+          "size": 237041429,
+          "sha256": "111bb591985ac0ea4e4ff4e1f8d6cca5e921f361bf47a3898b2dce51f03f6f9e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.51",
           "buildVersion": "90",
           "date": "2026-12-14",
@@ -70,6 +79,15 @@
       "iconURL": "https://raw.githubusercontent.com/RegramDev/Regram-ios/master/Reza/RGBranding/AppIcons.xcassets/RGClassic.appiconset/RGClassic-light.png",
       "category": "social",
       "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "34672",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
+          "size": 133504751,
+          "sha256": "537b8314d0ed72589c93dcc8cb11ccdfaa715ba88e6430aea6d1186acf4d7f13",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "13.5",
           "buildVersion": "34671",
@@ -139,6 +157,15 @@
       "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "music",
       "versions": [
+        {
+          "version": "3.9",
+          "buildVersion": "52",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/3.9/Antunes-3.9.ipa",
+          "size": 11420868,
+          "sha256": "4d53798ad8e046bc06a1425c207c48539ab895a8d6d85428e829483a1ed40732",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "3.8",
           "buildVersion": "49",
@@ -376,6 +403,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.72",
+          "buildVersion": "138",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.72/WQFiles.ipa",
+          "size": 3983302,
+          "sha256": "e9e85f620526e63c9695cb9455088ba6f76d543173331a3730506187cffc5ef7",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.71",
           "buildVersion": "137",
           "date": "2026-12-13T16:35:50Z",
@@ -413,6 +449,15 @@
       "iconURL": "https://raw.githubusercontent.com/Kianuni/WQGuard/main/WQGuard/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.3.7",
+          "buildVersion": "28",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
+          "size": 2790172,
+          "sha256": "6c06e737535171ab0ae7d6c5ff18bfd814bf01db9d28cf4c3e097c086a8a1e20",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.3.6",
           "buildVersion": "27",
@@ -482,6 +527,15 @@
       "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.1.7",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.7/APP_3.1.7.ipa",
+          "size": 74997979,
+          "sha256": "af185ed11739856f30f42c148f2e2cb2d4e9d6edce7c94435a5c485063062bfc",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "3.1.5",
           "buildVersion": "1",
@@ -715,6 +769,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.3",
+          "buildVersion": "1",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.3/Facet_0.2.3.ipa",
+          "size": 1597951,
+          "sha256": "95b297463ec022dcf064fcc37fe1a230ffc49f8d82deb02b492b0bfd9aa6cebe",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.1.10",
           "buildVersion": "1",
           "date": "2026-12-13T14:09:45Z",
@@ -774,12 +837,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.33",
-          "buildVersion": "131",
-          "date": "2026-12-13",
+          "version": "1.3.34",
+          "buildVersion": "132",
+          "date": "2026-12-14",
           "downloadURL": "https://update.gnoix.com/Gnoix_latest.ipa",
-          "size": 28231820,
-          "sha256": "5ff2c3e7448105ae1295980ebce02dba54e816eb6b514804e86ec82cfd05c8f4",
+          "size": 28394748,
+          "sha256": "d7bd3b18c65a1e83d153dd7146f61ea28bce6f0307744f88f129a29fa1aefca7",
           "minOSVersion": "16.0"
         }
       ],
