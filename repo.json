@@ -21,6 +21,15 @@
    "category": "entertainment",
    "versions": [
     {
+     "version": "1.8.53",
+     "buildVersion": "92",
+     "date": "2026-12-16",
+     "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.53/Yingxia-1.8.53-ios.ipa",
+     "size": 247477722,
+     "sha256": "fb5748097bbda1ee6dfa51d232e2500d953f15266b2247796f31b2cdea74a170",
+     "minOSVersion": "17.0"
+    },
+    {
      "version": "1.8.52",
      "buildVersion": "91",
      "date": "2026-12-15",
@@ -157,6 +166,15 @@
    "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
    "category": "music",
    "versions": [
+    {
+     "version": "4.0",
+     "buildVersion": "55",
+     "date": "2026-12-15T16:10:43Z",
+     "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.0/Antunes-4.0.ipa",
+     "size": 11845071,
+     "sha256": "a3c4bcc0ebad5d70749b3fd9e631adffa4040fceecf9ca5dc99ee7b797ed8443",
+     "minOSVersion": "16.0"
+    },
     {
      "version": "3.9",
      "buildVersion": "52",
@@ -507,6 +525,15 @@
    "category": "social",
    "versions": [
     {
+     "version": "0.10.2",
+     "buildVersion": "1",
+     "date": "2026-12-15T06:19:14Z",
+     "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.2/zhihu-minus-minus-v0.10.2-unsigned.ipa",
+     "size": 14945592,
+     "sha256": "a9181e80bddff3a8f0cd2ac384ef25e6e8e2634fab6a86416fc075881f4cf777",
+     "minOSVersion": "16.4"
+    },
+    {
      "version": "0.10.1",
      "buildVersion": "1",
      "date": "2026-11-25T07:00:41Z",
@@ -527,6 +554,15 @@
    "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
    "category": "utilities",
    "versions": [
+    {
+     "version": "3.1.9",
+     "buildVersion": "1",
+     "date": "2026-12-15T19:08:08Z",
+     "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.1.9/APP_3.1.9.ipa",
+     "size": 75021634,
+     "sha256": "213e65420661ae7699071253b11ac8ae3fcb6425f6c6393db545fa4e04238181",
+     "minOSVersion": "17.0"
+    },
     {
      "version": "3.1.7",
      "buildVersion": "1",
@@ -607,6 +643,16 @@
    "iconURL": "https://drive.google.com/uc?id=1mzp6E6nHRoZd3bArif4j0fpnbpxv8X0I&export=download",
    "category": "music",
    "versions": [
+    {
+     "version": "0.1.7",
+     "buildVersion": "19",
+     "date": "2026-12-15T16:57:15Z",
+     "localizedDescription": "Coda 7obu 增强版 v1.1.1（91vrvd/Coda；IPA 内版本仍为 0.1.7 build 19）。",
+     "downloadURL": "https://github.com/91vrvd/Coda/releases/download/v1.1.1/Coda-1.1.1-iOS.ipa",
+     "size": 21853777,
+     "sha256": "f4512f5d4e4d03133eb059ac97bbcadf77ae47b42cf3dfc3e45ba0a0737fc38b",
+     "minOSVersion": "16.0"
+    },
     {
      "version": "0.1.7",
      "buildVersion": "19",
@@ -882,6 +928,15 @@
    "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
    "category": "utilities",
    "versions": [
+    {
+     "version": "2.0.0",
+     "buildVersion": "1",
+     "date": "2026-12-15T20:22:19Z",
+     "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
+     "size": 166595323,
+     "sha256": "5939a808315089fc1c048f65c41f3d489d5f262571b52844a7bcadb4e24ab0cd",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "1.9.2",
      "buildVersion": "1",
