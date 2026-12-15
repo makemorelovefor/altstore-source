@@ -837,12 +837,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.34",
-          "buildVersion": "132",
-          "date": "2026-12-14",
+          "version": "1.3.33",
+          "buildVersion": "131",
+          "date": "2026-12-13",
           "downloadURL": "https://update.gnoix.com/Gnoix_latest.ipa",
-          "size": 28394748,
-          "sha256": "d7bd3b18c65a1e83d153dd7146f61ea28bce6f0307744f88f129a29fa1aefca7",
+          "size": 28231820,
+          "sha256": "5ff2c3e7448105ae1295980ebce02dba54e816eb6b514804e86ec82cfd05c8f4",
           "minOSVersion": "16.0"
         }
       ],
