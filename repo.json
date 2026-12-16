@@ -167,6 +167,15 @@
    "category": "music",
    "versions": [
     {
+     "version": "4.1",
+     "buildVersion": "58",
+     "date": "2026-12-16T07:30:19Z",
+     "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.1/Antunes-4.1.ipa",
+     "size": 12082116,
+     "sha256": "1f45b4bd24b6b4186fdd81fe4852815098d9ba9a5b7e2262411438b89c087b83",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "4.0",
      "buildVersion": "55",
      "date": "2026-12-15T16:10:43Z",
@@ -392,6 +401,15 @@
    "category": "utilities",
    "versions": [
     {
+     "version": "2.0.5",
+     "buildVersion": "12161641",
+     "date": "2026-12-16T08:43:18Z",
+     "downloadURL": "https://github.com/huami1314/WCLab/releases/download/v2.0.5/WCLab_2.0.5.ipa",
+     "size": 1152643,
+     "sha256": "ae1d382f9bdc17d9e963eceb92f25a81b8b1e06cac899828ff07e2ae27fe8c4d",
+     "minOSVersion": "16.0"
+    },
+    {
      "version": "2.0.3",
      "buildVersion": "12121654",
      "date": "2026-12-12T08:55:43Z",
@@ -420,6 +438,15 @@
    "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
    "category": "utilities",
    "versions": [
+    {
+     "version": "0.9.73",
+     "buildVersion": "139",
+     "date": "2026-12-16T11:50:24Z",
+     "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.73/WQFiles.ipa",
+     "size": 4009125,
+     "sha256": "55198380b09c66ada987b054de7225d95ee52db52e5ddc5810ceeda6695bce06",
+     "minOSVersion": "15.0"
+    },
     {
      "version": "0.9.72",
      "buildVersion": "138",
@@ -525,6 +552,15 @@
    "category": "social",
    "versions": [
     {
+     "version": "0.10.3",
+     "buildVersion": "1",
+     "date": "2026-12-16T15:01:43Z",
+     "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+     "size": 15361147,
+     "sha256": "8315aa449f9412fc38cfc49851e5d87963dfca7787908301a031b2eb9ca73160",
+     "minOSVersion": "16.4"
+    },
+    {
      "version": "0.10.2",
      "buildVersion": "1",
      "date": "2026-12-15T06:19:14Z",
@@ -554,6 +590,15 @@
    "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
    "category": "utilities",
    "versions": [
+    {
+     "version": "3.2.0",
+     "buildVersion": "1",
+     "date": "2026-12-16T19:19:13Z",
+     "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+     "size": 75200140,
+     "sha256": "a34c1abb098a2eb7b5c412e0020329d47887799944f00943b21ee17748b4cbed",
+     "minOSVersion": "17.0"
+    },
     {
      "version": "3.1.9",
      "buildVersion": "1",
@@ -719,6 +764,16 @@
    "versions": [
     {
      "version": "1.5",
+     "buildVersion": "7",
+     "date": "2026-12-16",
+     "localizedDescription": "1.5 版本（build 7），官网 sign.lc 官方下载。",
+     "downloadURL": "https://res.lcsignx.com/d/LCSign.ipa?sign=AvPw1uVguTFnZgI4EUEN1CEk-JtjID6YPaY1sTxMNPU=:0",
+     "size": 21645343,
+     "sha256": "211b05aa3fbf2a6c5fb7d5433188eff9116035b016215dba66282dada57505d2",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "1.5",
      "buildVersion": "4",
      "date": "2026-12-14",
      "localizedDescription": "1.5 版本（build 4），官网 sign.lc 官方下载。",
@@ -824,6 +879,15 @@
    "iconURL": "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
    "category": "utilities",
    "versions": [
+    {
+     "version": "0.2.5",
+     "buildVersion": "1",
+     "date": "2026-12-16T08:44:08Z",
+     "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+     "size": 1621341,
+     "sha256": "c16697ec012288ae296ffea6f661157a5c0ff274eb9c72f4e66cd51a9eea7b6f",
+     "minOSVersion": "16.0"
+    },
     {
      "version": "0.2.3",
      "buildVersion": "1",
