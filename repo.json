@@ -1031,6 +1031,31 @@
           "minOSVersion": "18.0"
         }
       ]
+    },
+    {
+      "name": "Heartbeat",
+      "bundleIdentifier": "com.5suodiaowei.heartbeat",
+      "developerName": "5suodiaowei",
+      "subtitle": "多平台原生音乐客户端",
+      "localizedDescription": "Heartbeat 是独立维护的原生音乐客户端，支持网易云音乐、QQ 音乐、酷狗音乐与汽水音乐，各平台能力不同。iOS IPA 未签名，需通过适用的侧载签名工具安装。\n\nhttps://github.com/5suodiaowei/Heartbeat",
+      "iconURL": "https://raw.githubusercontent.com/5suodiaowei/Heartbeat/main/docs/assets/icon.png",
+      "category": "music",
+      "versions": [
+        {
+          "version": "1.1.4",
+          "buildVersion": "137",
+          "date": "2026-12-15",
+          "localizedDescription": "新增，开屏封面墙开关，播放页封面水波纹2.0，可自由调节，Siri快捷指令，可自由改名，随后呼叫Siri即可打开软件播放\n\n改进了一些地方，修复了一些问题",
+          "downloadURL": "https://github.com/5suodiaowei/Heartbeat/releases/download/v1.1.4/Heartbeat-iOS-1.1.4.ipa",
+          "size": 11521224,
+          "sha256": "8237704685d9d872e48fe1e1d9a8484d9461d7c5a422fc2d8e220822e5cf22e8",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }
