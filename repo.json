@@ -1111,6 +1111,31 @@
         "entitlements": [],
         "privacy": {}
       }
+    },
+    {
+      "name": "Locus",
+      "bundleIdentifier": "com.chrismack.locus",
+      "developerName": "ChrisMack32",
+      "subtitle": "GPS 定位模拟",
+      "localizedDescription": "Locus 是免费开源的 iPhone 定位模拟工具：地图点选瞬移、摇杆走路/跑步/骑行/驾驶、路线与 GPX 导入，通过开发者定位服务注入系统。iOS 27 可在手机上直接配对，iOS 18-26 需导入 RPPairing 文件，并配合 LocalDevVPN 使用。\n\nhttps://github.com/ChrisMack32/Locus",
+      "iconURL": "https://raw.githubusercontent.com/ChrisMack32/Locus/main/docs/screenshots/map.png",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "4",
+          "date": "2026-12-18",
+          "localizedDescription": "Built with iOS 27.2 SDK；修复 LocalDevVPN 状态检测。",
+          "downloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
+          "size": 7152965,
+          "sha256": "2af370f6222b00509a89cb8d6db409753b805644d0e5bede8cade9ef6e673b8c",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
     }
   ]
 }
