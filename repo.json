@@ -322,21 +322,22 @@
     },
     {
       "name": "iPadn",
-      "bundleIdentifier": "app.local.iPadn",
-      "developerName": "mengangs",
+      "bundleIdentifier": "com.local.ipadn",
+      "developerName": "Alex0510",
       "subtitle": "App Store IPA 下载安装",
-      "localizedDescription": "iOS App Store IPA 下载与安装工具，可下载商店应用的安装包并安装。",
+      "localizedDescription": "iOS App Store IPA 下载与安装工具，可下载商店应用的安装包并安装；支持本机应用与应用数据目录浏览、备份。\n\nhttps://github.com/Alex0510/ipadn",
       "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "category": "utilities",
       "versions": [
         {
-          "version": "2.3.5",
-          "buildVersion": "41",
-          "date": "2026-11-23T15:22:43Z",
-          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-          "size": 50052300,
-          "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
-          "minOSVersion": "16.0"
+          "version": "2.4.9",
+          "buildVersion": "50",
+          "date": "2026-12-17",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.4.9/iPadn-2.4.9.ipa",
+          "size": 55122374,
+          "sha256": "9a22483dc7717b8dc277351ccba1df0e9da009e884e7edcc208e5f25537e15a5",
+          "minOSVersion": "16.0",
+          "localizedDescription": "本机应用、应用数据目录优化；应用组目录浏览、备份、清除，媒体预览；功能中心增加访问途径设置。"
         }
       ]
     },
