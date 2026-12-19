@@ -21,6 +21,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.56",
+          "buildVersion": "95",
+          "date": "2026-12-19",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.56/Yingxia-1.8.56-ios.ipa",
+          "size": 250201118,
+          "sha256": "f459d8e5569e732cd3229f69573d9c556f4ce6c0214cb86bea66d11f20e6ba7e",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.55",
           "buildVersion": "94",
           "date": "2026-12-17",
@@ -157,6 +166,15 @@
       "versions": [
         {
           "version": "1.8.13",
+          "buildVersion": "14",
+          "date": "2026-12-18T02:06:13Z",
+          "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build14/Yingxia-1.8.13-build14-iOS16.2-NoJava-unsigned.ipa",
+          "size": 114368712,
+          "sha256": "c24f8ef369aa9b2fe20cac7b258c7ef0d0f4fe612e4886f84843bae050f5cd36",
+          "minOSVersion": "16.2"
+        },
+        {
+          "version": "1.8.13",
           "buildVersion": "13",
           "date": "2026-12-09T02:02:07Z",
           "downloadURL": "https://github.com/lmentor/tvbox-silicon/releases/download/build13/Yingxia-1.8.13-build13-iOS16.2-NoJava-unsigned.ipa",
@@ -175,6 +193,15 @@
       "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "music",
       "versions": [
+        {
+          "version": "4.3",
+          "buildVersion": "60",
+          "date": "2026-12-18T08:12:56Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.3/Antunes-4.3.ipa",
+          "size": 12277299,
+          "sha256": "ef7de1a3e980311a606da11eda7e6950385a16645af191c4bf00cc1b0578a26f",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "4.2",
           "buildVersion": "59",
@@ -330,6 +357,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "52",
+          "date": "2026-12-18T15:17:46Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.1/iPadn-2.5.1.ipa",
+          "size": 55218743,
+          "sha256": "0e2ba551d9f42c183a07d4434987269a6d1acb4fc5e07fb0e52671b04c558f61",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.4.9",
           "buildVersion": "50",
           "date": "2026-12-17",
@@ -457,6 +493,15 @@
       "iconURL": "https://raw.githubusercontent.com/kolbicz/WQFiles/main/icons/AppIcon1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.9.75",
+          "buildVersion": "141",
+          "date": "2026-12-18T17:00:09Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+          "size": 4056626,
+          "sha256": "8046962eaa844c6ebf930c0c147364bff81204a03ab9c153ca024e3c6a551f4b",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.74",
           "buildVersion": "140",
@@ -619,6 +664,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.3",
+          "buildVersion": "1",
+          "date": "2026-12-18T14:55:37Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.3/APP_3.2.3.ipa",
+          "size": 75418082,
+          "sha256": "2e645bf8305f54e9c03bf2a4b12cc79e28a4e27a9acad29d66fa0dabbf7d53ad",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.2.1",
           "buildVersion": "1",
           "date": "2026-12-17T12:59:40Z",
@@ -725,6 +779,15 @@
       "iconURL": "https://drive.google.com/uc?id=1mzp6E6nHRoZd3bArif4j0fpnbpxv8X0I&export=download",
       "category": "music",
       "versions": [
+        {
+          "version": "1.4.0",
+          "buildVersion": "140",
+          "date": "2026-12-18T18:30:04Z",
+          "downloadURL": "https://github.com/91vrvd/Coda/releases/download/v1.4.0/Coda-1.4.0-iOS.ipa",
+          "size": 23679216,
+          "sha256": "21069d2977075fc6d00796bf7c6715f0e9a1f9d44dae2ad1fa8be3b7c0f43ca8",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "1.2.1",
           "buildVersion": "121",
@@ -1005,11 +1068,11 @@
       "versions": [
         {
           "version": "1.3.36",
-          "buildVersion": "138",
-          "date": "2026-12-18",
+          "buildVersion": "134",
+          "date": "2026-12-17",
           "downloadURL": "https://update.gnoix.com/Gnoix_latest.ipa",
-          "size": 17869856,
-          "sha256": "4fe7e02e182a9d224ff506a1710ad093bd70c1729bcecede773b116e5b08f14f",
+          "size": 40446537,
+          "sha256": "daabc9e05835079861c1c9e053d516febee82b30444e3a750048bc7132f60919",
           "minOSVersion": "16.0"
         }
       ],
@@ -1030,6 +1093,15 @@
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "1",
+          "date": "2026-12-18T16:02:48Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
+          "size": 170492291,
+          "sha256": "87e38759db0d1f38b4569ff0f4f95be75d945ef2d9c18bce0bea8a5076e2c309",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.1.0",
           "buildVersion": "1",
