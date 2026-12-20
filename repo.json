@@ -21,6 +21,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.59",
+          "buildVersion": "98",
+          "date": "2026-12-20",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.59/Yingxia-1.8.59-ios.ipa",
+          "size": 255200387,
+          "sha256": "4bc6d511fb0826104dd0af51e74c0902e8afb0bed21f9af56daabe63a17271f0",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.58",
           "buildVersion": "97",
           "date": "2026-12-19",
@@ -212,6 +221,15 @@
       "category": "music",
       "versions": [
         {
+          "version": "4.5",
+          "buildVersion": "62",
+          "date": "2026-12-20T14:45:52Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.5/Antunes-4.5.ipa",
+          "size": 12599017,
+          "sha256": "8e4d18cb7cf8e7d79f79162b8b4469912ed0bc62363ae5f31c62aa4277830df4",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "4.4",
           "buildVersion": "61",
           "date": "2026-12-19T10:54:04Z",
@@ -343,6 +361,15 @@
       "iconURL": "https://raw.githubusercontent.com/KaiC5504/BiliFast/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "category": "entertainment",
       "versions": [
+        {
+          "version": "1.6.2",
+          "buildVersion": "1",
+          "date": "2026-12-20T10:01:04Z",
+          "downloadURL": "https://github.com/KaiC5504/BiliFast/releases/download/v1.6.2-1/BiliFast-1.6.2.ipa",
+          "size": 19785700,
+          "sha256": "b5950a206ae5750bb27d8045e8619cf6c762de5f6315de67a711ee621a474c6e",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.6.1",
           "buildVersion": "1",
@@ -530,6 +557,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20T15:32:46Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "sha256": "426153a269666d9209240994b8edf4e5ac6aa1824dea0a3a1adbb053257d20ff",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.75",
           "buildVersion": "141",
           "date": "2026-12-18T17:00:09Z",
@@ -699,6 +735,15 @@
       "iconURL": "https://raw.githubusercontent.com/pxx917144686/APP/main/APP/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "3.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T14:50:23Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.6/APP_3.2.6.ipa",
+          "size": 70396121,
+          "sha256": "39668abafa99fa753cfd49f7c56458b4819ef31877f4dc0421a51253159a5be5",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "3.2.4",
           "buildVersion": "1",
@@ -919,6 +964,16 @@
       "versions": [
         {
           "version": "1.6",
+          "buildVersion": "2",
+          "date": "2026-12-20",
+          "localizedDescription": "1.6 版本（build 2），官网 sign.lc 官方下载。",
+          "downloadURL": "https://res.lcsignx.com/d/LCSign.ipa?sign=AvPw1uVguTFnZgI4EUEN1CEk-JtjID6YPaY1sTxMNPU=:0",
+          "size": 24085610,
+          "sha256": "fbf785d3f3cb60dfea3eb0556bf9b950327645425e272cd26e21fa4bf07e2c86",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.6",
           "buildVersion": "1",
           "date": "2026-12-20",
           "localizedDescription": "1.6 版本（build 1），官网 sign.lc 官方下载。",
@@ -1045,6 +1100,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.2.6",
+          "buildVersion": "1",
+          "date": "2026-12-20T17:15:54Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.6/Facet_0.2.6.ipa",
+          "size": 2621336,
+          "sha256": "fb7641b3f4991f6e57b71028038d2dbed7369de3f883cabe1bdca7362c3e0978",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.2.5",
           "buildVersion": "1",
           "date": "2026-12-16T08:44:08Z",
@@ -1148,6 +1212,15 @@
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T14:20:57Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
+          "size": 171337977,
+          "sha256": "c75006063a1f04003c186af1fde5b61d2846dad786d7e6b2328a2a5b0af29ce7",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.1.2",
           "buildVersion": "1",
