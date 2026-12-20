@@ -1068,11 +1068,11 @@
       "versions": [
         {
           "version": "1.3.36",
-          "buildVersion": "138",
-          "date": "2026-12-18",
+          "buildVersion": "143",
+          "date": "2026-12-19",
           "downloadURL": "https://update.gnoix.com/Gnoix_latest.ipa",
-          "size": 17869856,
-          "sha256": "4fe7e02e182a9d224ff506a1710ad093bd70c1729bcecede773b116e5b08f14f",
+          "size": 17990646,
+          "sha256": "962af7330eee617733c1fcea323183c809d3f0878852a4ec7fc7a04b6bbe3c76",
           "minOSVersion": "16.0"
         }
       ],
