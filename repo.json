@@ -21,6 +21,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.8.58",
+          "buildVersion": "97",
+          "date": "2026-12-19",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.58/Yingxia-1.8.58-ios.ipa",
+          "size": 251686438,
+          "sha256": "6937297dde81079d10a2076568d0ecda118896b26b736a0668aa7fbe7c997bbd",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.8.56",
           "buildVersion": "95",
           "date": "2026-12-19",
@@ -108,6 +117,15 @@
       "versions": [
         {
           "version": "13.5",
+          "buildVersion": "34673",
+          "date": "2026-12-19T14:01:39Z",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34673/Reza-13.5-b34673.ipa",
+          "size": 133439467,
+          "sha256": "980bc0aa41fba5a5f1c3d1ed1038ac5cbc89d9e2faaca8ccef4ecefa835222f9",
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "13.5",
           "buildVersion": "34672",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34672/Reza-13.5-b34672.ipa",
@@ -193,6 +211,15 @@
       "iconURL": "https://raw.githubusercontent.com/Anyu1014/Antunes/3.1/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "music",
       "versions": [
+        {
+          "version": "4.4",
+          "buildVersion": "61",
+          "date": "2026-12-19T10:54:04Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.4/Antunes-4.4.ipa",
+          "size": 12488536,
+          "sha256": "dc67819fd70d73969d29c2fbcdc5190f84fcc7b948d9de4dfa87430873fef553",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "4.3",
           "buildVersion": "60",
@@ -356,6 +383,15 @@
       "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "53",
+          "date": "2026-12-19T15:02:59Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.2/iPadn-2.5.2.ipa",
+          "size": 59420689,
+          "sha256": "d4de692e424c7782f12d58b99d8f321bb3b453ae234acf52c2a454b6f7a90650",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.5.1",
           "buildVersion": "52",
@@ -664,6 +700,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.4",
+          "buildVersion": "1",
+          "date": "2026-12-19T03:56:37Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.4/APP_3.2.4.ipa",
+          "size": 70320106,
+          "sha256": "156bb49974c024080a8c292ced2134de876a0a7f960d3d79db65d8cabb0209e0",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.2.3",
           "buildVersion": "1",
           "date": "2026-12-18T14:55:37Z",
@@ -872,6 +917,16 @@
       "iconURL": "https://drive.google.com/uc?id=1EN0Iz5jsJ5uToVr7_JLQsXUf00H4l1U2&export=download",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "1",
+          "date": "2026-12-20",
+          "localizedDescription": "1.6 版本（build 1），官网 sign.lc 官方下载。",
+          "downloadURL": "https://res.lcsignx.com/d/LCSign.ipa?sign=AvPw1uVguTFnZgI4EUEN1CEk-JtjID6YPaY1sTxMNPU=:0",
+          "size": 21840952,
+          "sha256": "6db94d5cc49ff8c8e1bfc15ce65b36061f70e5a58838983a328a7bca52bea4bc",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.5",
           "buildVersion": "7",
@@ -1093,6 +1148,15 @@
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.1.2",
+          "buildVersion": "1",
+          "date": "2026-12-19T00:58:31Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
+          "size": 170557456,
+          "sha256": "5b70810149dc8a365d4d726d5b58673a1a9fece3b95ffd5ec0da4639a9cd0375",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.1.1",
           "buildVersion": "1",
