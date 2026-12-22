@@ -221,6 +221,15 @@
       "category": "music",
       "versions": [
         {
+          "version": "4.7",
+          "buildVersion": "64",
+          "date": "2026-12-21T20:16:06Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.7/Antunes-4.7.ipa",
+          "size": 12647776,
+          "sha256": "c9a1d2df13cf03a899b4fc0671f65b2bd69713a34ae29f8ae728d2f53ddeadb0",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "4.5",
           "buildVersion": "62",
           "date": "2026-12-20T14:45:52Z",
@@ -410,6 +419,15 @@
       "iconURL": "https://raw.githubusercontent.com/mengangs/ipadn/main/iPadn-iOS/iPadn/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
       "category": "utilities",
       "versions": [
+        {
+          "version": "2.5.4",
+          "buildVersion": "64",
+          "date": "2026-12-21T16:33:21Z",
+          "downloadURL": "https://github.com/Alex0510/ipadn/releases/download/2.5.4/iPadn-2.5.4.ipa",
+          "size": 66298618,
+          "sha256": "06d6b72949bf60465fdc954368a06fcf332d56a344fc2f844620e6b064c3ad89",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.5.2",
           "buildVersion": "53",
@@ -736,6 +754,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "3.2.8",
+          "buildVersion": "1",
+          "date": "2026-12-21T17:31:01Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.8/APP_2.3.8.ipa",
+          "size": 70067686,
+          "sha256": "a7eb8f81541d040cc50712bf929a571a40329fdaff9a9d75f223cca7e9853811",
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.2.6",
           "buildVersion": "1",
           "date": "2026-12-20T14:50:23Z",
@@ -870,6 +897,15 @@
       "category": "music",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "150",
+          "date": "2026-12-21T05:23:27Z",
+          "downloadURL": "https://github.com/91vrvd/Coda/releases/download/v1.5.0/Coda-1.5.0-iOS.ipa",
+          "size": 24599421,
+          "sha256": "9911dd40ed62a54e0670335ed4d4bc6bae2c01206e8e06ca1dd7ec34eecb1fdd",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.0",
           "buildVersion": "140",
           "date": "2026-12-18T18:30:04Z",
@@ -962,6 +998,16 @@
       "iconURL": "https://drive.google.com/uc?id=1EN0Iz5jsJ5uToVr7_JLQsXUf00H4l1U2&export=download",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "3",
+          "date": "2026-12-21",
+          "localizedDescription": "1.6 版本（build 3），官网 sign.lc 官方下载。",
+          "downloadURL": "https://res.lcsignx.com/d/LCSign.ipa?sign=AvPw1uVguTFnZgI4EUEN1CEk-JtjID6YPaY1sTxMNPU=:0",
+          "size": 24440346,
+          "sha256": "34f53f729bc48d9f5d05662f9d93ce6a321449617ad78f78861f3cf7f84ee1cb",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.6",
           "buildVersion": "2",
